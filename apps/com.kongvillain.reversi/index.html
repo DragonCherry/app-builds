@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>Reversi</title>
+<style>.badge{margin-right:6px}.badge:empty{display:none}
+  :root { color-scheme: light dark; --bg: #f5f5f7; --card: #fff; --fg: #1d1d1f; --muted: #6e6e73; --accent: #0071e3; --soft: #e8e8ed; --warn-bg: #fff4e5; --warn-fg: #8a4b00; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000; --card: #1c1c1e; --fg: #f5f5f7; --muted: #a1a1a6; --accent: #2997ff; --soft: #2c2c2e; --warn-bg: #3a2a12; --warn-fg: #ffc46b; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 480px; margin: 0 auto; padding: 20px 16px 32px; }
+  .card { background: var(--card); border-radius: 18px; padding: 20px; margin-bottom: 14px; }
+  .head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .icon { width: 64px; height: 64px; border-radius: 14px; flex: none; background: var(--soft); object-fit: cover; }
+  h1 { font-size: 24px; margin: 0; line-height: 1.25; }
+  h2 { font-size: 19px; margin: 0; line-height: 1.25; }
+  .meta { color: var(--muted); font-size: 15px; margin: 2px 0 0; }
+  a.btn { display: block; text-align: center; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; padding: 8px; border-radius: 10px; font-size: 15px; }
+  a.back { display: block; text-align: center; background: var(--soft); color: var(--fg); text-decoration: none; font-weight: 600; padding: 8px; border-radius: 10px; font-size: 15px; margin-bottom: 14px; }
+  .row { display: flex; gap: 10px; }
+  .row a { flex: 1; }
+  a.sub { display: block; text-align: center; background: var(--soft); color: var(--fg); text-decoration: none; font-weight: 600; padding: 8px; border-radius: 10px; font-size: 15px; }
+  .state { font-size: 14px; margin: 2px 0 0; color: var(--fg); }
+  .state:empty { display: none; }
+
+  .plats { display: flex; flex-direction: column; }
+  .plats.ios #android, .plats.android #ios { display: none; }
+  .plats.android #android { order: -1; }
+  .tog { display: flex; gap: 8px; margin-bottom: 14px; }
+  .tog button { flex: 1; font: inherit; font-size: 15px; font-weight: 600; padding: 8px; border: 0; border-radius: 10px; background: var(--soft); color: var(--fg); }
+  .tog button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  a.btn.big { padding: 16px; font-size: 19px; }
+  .guide { font-size: 15px; margin: 12px 0 0; padding-left: 22px; }
+  .notes { white-space: pre-line; font-size: 15px; margin: 10px 0 0; }
+  .notes:empty { display: none; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="https://dragoncherry.github.io/app-builds/">← 전체 앱 목록</a>
+  <div class="tog" id="tog"><button type="button" data-p="ios">iOS</button><button type="button" data-p="android">Android</button><button type="button" data-p="all">전체</button></div>
+  <div class="plats all" id="plats">
+  <section id="ios">
+  <div class="card">
+    <div class="head">
+      <img class="icon" src="icon.png?b=30" alt="">
+      <div>
+        <h1>Reversi</h1>
+        <p class="state" id="state">⏳ 1.0.1 심사 중</p>
+        <p class="meta" id="meta">1.0.1 (30) · 용량 49 MB · 2026-12-12 04:35</p>
+      </div>
+    </div>
+    <a class="btn" id="install" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.reversi%2Fmanifest.plist%3Fb%3D30">설치 / Install</a>
+  </div>
+  </section>
+  <section id="android">
+  <div class="card">
+    <h2>Android</h2>
+    <p class="meta" id="a-none" >아직 Android 빌드 없음</p>
+    <div id="a-have" hidden>
+      <p class="meta" id="a-meta"></p>
+      <p class="notes" id="a-notes"></p>
+      <a class="btn big" id="a-btn" href="">APK 받기</a>
+      <ol class="guide">
+        <li>이 페이지를 폰의 Chrome에서 열고 "APK 받기"를 눌러 내려받기</li>
+        <li>처음 한 번 "이 출처에서 설치"를 허용 (설정 화면이 나오면 켜고 돌아오기)</li>
+        <li>내려받은 파일을 열어 설치. Play Protect 경고가 나오면 "무시하고 설치"</li>
+      </ol>
+      <p class="meta">이 앱 설치 주소는 늘 같아요(언제 열어도 최신 빌드): https://dragoncherry.github.io/app-builds/apps/com.kongvillain.reversi/<br>파일이 커서 Wi-Fi에서 받기를 권장해요.</p>
+    </div>
+  </div>
+  </section>
+  </div>
+</main>
+<script>
+function sizeText(n) { return n >= 1048576 ? Math.round(n / 1048576) + " MB" : Math.max(1, Math.ceil(n / 1024)) + " KB"; }
+function adhocPlatform(ua, touchPoints) {
+  if (/Android/i.test(ua)) return "android";
+  if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && touchPoints > 1)) return "ios";
+  return "all";
+}
+function setPlat(p) {
+  document.getElementById("plats").className = "plats " + p;
+  document.querySelectorAll("#tog button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-p") === p ? "true" : "false"); });
+}
+setPlat(adhocPlatform(navigator.userAgent || "", navigator.maxTouchPoints || 0));
+document.querySelectorAll("#tog button").forEach(function (b) { b.addEventListener("click", function () { setPlat(b.getAttribute("data-p")); }); });
+fetch("android.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (a) {
+  if (!a.apk_url) return;
+  var mb = a.size_bytes ? " · 용량 " + sizeText(a.size_bytes) : "";
+  document.getElementById("a-meta").textContent = a.version + " (" + a.build + ")" + mb + " · " + a.date;
+  document.getElementById("a-notes").textContent = a.notes || "";
+  document.getElementById("a-btn").href = a.apk_url;
+  document.getElementById("a-have").hidden = false;
+  document.getElementById("a-none").hidden = true;
+}).catch(function () {});
+// The page itself may be cached for a few minutes: read the current build and badge uncached.
+fetch("../../status.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (st) {
+  var e = st["com.kongvillain.reversi"]; document.getElementById("state").textContent = e && e.label ? e.label : "";
+}).catch(function () {});
+fetch("build.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (b) {
+  var mb = b.size_bytes ? " · 용량 " + sizeText(b.size_bytes) : "";
+  document.getElementById("meta").textContent = b.version + " (" + b.build + ")" + mb + " · " + b.date;
+  document.getElementById("install").href = "itms-services://?action=download-manifest&url=" + encodeURIComponent("https://dragoncherry.github.io/app-builds/apps/com.kongvillain.reversi/manifest.plist?b=" + b.build);
+}).catch(function () {});
+</script>
+</body>
+</html>

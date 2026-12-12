@@ -1,0 +1,46 @@
+{
+ "com.jy.audioplayer": {
+  "s": "review",
+  "label": "⏳ 0.4.0 심사 중 · 출시 0.3.0"
+ },
+ "com.kongvillain.chess3d": {
+  "s": "review",
+  "label": "⏳ 1.0.1 심사 중"
+ },
+ "com.kongvillain.gomoku": {
+  "s": "review",
+  "label": "⏳ 1.0.1 심사 중"
+ },
+ "com.kongvillain.janggi": {
+  "s": "review",
+  "label": "⏳ 1.0.1 심사 중"
+ },
+ "com.kongvillain.kidscoding": {
+  "s": "rejected",
+  "label": "⚠️ 1.0.0 리젝"
+ },
+ "com.kongvillain.kongenglish": {
+  "s": "rejected",
+  "label": "⚠️ 1.0.0 리젝"
+ },
+ "com.kongvillain.openkorean": {
+  "s": "test",
+  "label": "🧪 1 확인 요청"
+ },
+ "com.kongvillain.reversi": {
+  "s": "review",
+  "label": "⏳ 1.0.1 심사 중"
+ },
+ "com.kongvillain.sudoku": {
+  "s": "review",
+  "label": "⏳ 1.0.1 심사 중"
+ },
+ "com.kongvillain.timestables": {
+  "s": "live",
+  "label": "🟢 1.0.2 출시"
+ },
+ "com.kongvillain.wordcurve": {
+  "s": "review",
+  "label": "⏳ 1.0.1 심사 중"
+ }
+}

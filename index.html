@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>App Builds</title>
+<style>.badge{margin-right:6px}.badge:empty{display:none}
+  :root { color-scheme: light dark; --bg: #f5f5f7; --card: #fff; --fg: #1d1d1f; --muted: #6e6e73; --accent: #0071e3; --soft: #e8e8ed; --warn-bg: #fff4e5; --warn-fg: #8a4b00; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #000; --card: #1c1c1e; --fg: #f5f5f7; --muted: #a1a1a6; --accent: #2997ff; --soft: #2c2c2e; --warn-bg: #3a2a12; --warn-fg: #ffc46b; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 480px; margin: 0 auto; padding: 20px 16px 32px; }
+  .card { background: var(--card); border-radius: 18px; padding: 20px; margin-bottom: 14px; }
+  .head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .icon { width: 64px; height: 64px; border-radius: 14px; flex: none; background: var(--soft); object-fit: cover; }
+  h1 { font-size: 24px; margin: 0; line-height: 1.25; }
+  h2 { font-size: 19px; margin: 0; line-height: 1.25; }
+  .meta { color: var(--muted); font-size: 15px; margin: 2px 0 0; }
+  a.btn { display: block; text-align: center; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; padding: 8px; border-radius: 10px; font-size: 15px; }
+  a.back { display: block; text-align: center; background: var(--soft); color: var(--fg); text-decoration: none; font-weight: 600; padding: 8px; border-radius: 10px; font-size: 15px; margin-bottom: 14px; }
+  .row { display: flex; gap: 10px; }
+  .row a { flex: 1; }
+  a.sub { display: block; text-align: center; background: var(--soft); color: var(--fg); text-decoration: none; font-weight: 600; padding: 8px; border-radius: 10px; font-size: 15px; }
+  .state { font-size: 14px; margin: 2px 0 0; color: var(--fg); }
+  .state:empty { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1 style="margin:8px 0 16px">테스트 빌드</h1>
+  <div class="card" data-app="com.jy.audioplayer">
+    <div class="head"><img class="icon" src="apps/com.jy.audioplayer/icon.png?b=17" alt=""><div><h2><a href="apps/com.jy.audioplayer/" style="color:inherit;text-decoration:none">Audio Cut</a></h2>
+      <p class="state">⏳ 0.4.0 심사 중 · 출시 0.3.0</p>
+      <p class="meta">0.4.0 (17) · 용량 4 MB · 2026-12-08 23:31</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.jy.audioplayer%2Fmanifest.plist%3Fb%3D17">설치</a><a class="sub" href="apps/com.jy.audioplayer/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.chess3d">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.chess3d/icon.png?b=29" alt=""><div><h2><a href="apps/com.kongvillain.chess3d/" style="color:inherit;text-decoration:none">Chess 3D</a></h2>
+      <p class="state">⏳ 1.0.1 심사 중</p>
+      <p class="meta">1.0.1 (29) · 용량 49 MB · 2026-12-12 00:43</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.chess3d%2Fmanifest.plist%3Fb%3D29">설치</a><a class="sub" href="apps/com.kongvillain.chess3d/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.gomoku">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.gomoku/icon.png?b=32" alt=""><div><h2><a href="apps/com.kongvillain.gomoku/" style="color:inherit;text-decoration:none">Gomoku</a></h2>
+      <p class="state">⏳ 1.0.1 심사 중</p>
+      <p class="meta">1.0.1 (32) · 용량 42 MB · 2026-12-12 04:30</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.gomoku%2Fmanifest.plist%3Fb%3D32">설치</a><a class="sub" href="apps/com.kongvillain.gomoku/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.janggi">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.janggi/icon.png?b=39" alt=""><div><h2><a href="apps/com.kongvillain.janggi/" style="color:inherit;text-decoration:none">Janggi</a></h2>
+      <p class="state">⏳ 1.0.1 심사 중</p>
+      <p class="meta">1.0.1 (39) · 용량 49 MB · 2026-12-12 01:05</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.janggi%2Fmanifest.plist%3Fb%3D39">설치</a><a class="sub" href="apps/com.kongvillain.janggi/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.kidscoding">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.kidscoding/icon.png?b=33" alt=""><div><h2><a href="apps/com.kongvillain.kidscoding/" style="color:inherit;text-decoration:none">Kids Coding</a></h2>
+      <p class="state">⚠️ 1.0.0 리젝</p>
+      <p class="meta">1.0.1 (33) · 용량 51 MB · 2026-12-11 03:24</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.kidscoding%2Fmanifest.plist%3Fb%3D33">설치</a><a class="sub" href="apps/com.kongvillain.kidscoding/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.kongenglish">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.kongenglish/icon.png?b=25" alt=""><div><h2><a href="apps/com.kongvillain.kongenglish/" style="color:inherit;text-decoration:none">Kids Voca</a></h2>
+      <p class="state">⚠️ 1.0.0 리젝</p>
+      <p class="meta">1.0.1 (25) · 용량 61 MB · 2026-12-11 07:16</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.kongenglish%2Fmanifest.plist%3Fb%3D25">설치</a><a class="sub" href="apps/com.kongvillain.kongenglish/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.kongjump">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.kongjump/icon.png?b=7" alt=""><div><h2><a href="apps/com.kongvillain.kongjump/" style="color:inherit;text-decoration:none">Kong Villain Jump</a></h2>
+      <p class="state"></p>
+      <p class="meta">0.1.0 (7) · 용량 30 MB · 2026-12-10 23:54</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.kongjump%2Fmanifest.plist%3Fb%3D7">설치</a><a class="sub" href="apps/com.kongvillain.kongjump/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.openkorean">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.openkorean/icon.png?b=24" alt=""><div><h2><a href="apps/com.kongvillain.openkorean/" style="color:inherit;text-decoration:none">TOPIK Korean</a></h2>
+      <p class="state">🧪 1 확인 요청</p>
+      <p class="meta">1.0.1 (24) · 용량 268 MB · 2026-12-12 19:17</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.openkorean%2Fmanifest.plist%3Fb%3D24">설치</a><a class="sub" href="apps/com.kongvillain.openkorean/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.reversi">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.reversi/icon.png?b=30" alt=""><div><h2><a href="apps/com.kongvillain.reversi/" style="color:inherit;text-decoration:none">Reversi</a></h2>
+      <p class="state">⏳ 1.0.1 심사 중</p>
+      <p class="meta">1.0.1 (30) · 용량 49 MB · 2026-12-12 04:35</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.reversi%2Fmanifest.plist%3Fb%3D30">설치</a><a class="sub" href="apps/com.kongvillain.reversi/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.sudoku">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.sudoku/icon.png?b=10" alt=""><div><h2><a href="apps/com.kongvillain.sudoku/" style="color:inherit;text-decoration:none">Sudoku</a></h2>
+      <p class="state">⏳ 1.0.1 심사 중</p>
+      <p class="meta">1.0.1 (10) · 용량 37 MB · 2026-12-12 04:39</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.sudoku%2Fmanifest.plist%3Fb%3D10">설치</a><a class="sub" href="apps/com.kongvillain.sudoku/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.timestables">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.timestables/icon.png?b=22" alt=""><div><h2><a href="apps/com.kongvillain.timestables/" style="color:inherit;text-decoration:none">Times Tables</a></h2>
+      <p class="state">🟢 1.0.2 출시</p>
+      <p class="meta">1.0.3 (22) · 용량 39 MB · 2026-12-11 04:28</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.timestables%2Fmanifest.plist%3Fb%3D22">설치</a><a class="sub" href="apps/com.kongvillain.timestables/">자세히</a></div>
+  </div>
+  <div class="card" data-app="com.kongvillain.wordcurve">
+    <div class="head"><img class="icon" src="apps/com.kongvillain.wordcurve/icon.png?b=53" alt=""><div><h2><a href="apps/com.kongvillain.wordcurve/" style="color:inherit;text-decoration:none">Open Voca</a></h2>
+      <p class="state">⏳ 1.0.1 심사 중</p>
+      <p class="meta">1.0.1 (53) · 용량 298 MB · 2026-12-12 19:35</p></div></div>
+    <div class="row"><a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fdragoncherry.github.io%2Fapp-builds%2Fapps%2Fcom.kongvillain.wordcurve%2Fmanifest.plist%3Fb%3D53">설치</a><a class="sub" href="apps/com.kongvillain.wordcurve/">자세히</a></div>
+  </div>
+</main>
+<script>
+function sizeText(n) { return n >= 1048576 ? Math.round(n / 1048576) + " MB" : Math.max(1, Math.ceil(n / 1024)) + " KB"; }
+// Status badges from status.json (generated from apps.json, docs/ssot.md): bundle -> { s, label }
+fetch("status.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (st) {
+  document.querySelectorAll("[data-app]").forEach(function (card) {
+    var e = st[card.getAttribute("data-app")];
+    card.querySelector(".state").textContent = e && e.label ? e.label : "";
+  });
+}).catch(function () {});
+// Root page may be cached: refresh each app's version and install link from its build.json (uncached).
+document.querySelectorAll("[data-app]").forEach(function (card) {
+  var app = card.getAttribute("data-app");
+  fetch("apps/" + app + "/build.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (b) {
+    var mb = b.size_bytes ? " · 용량 " + sizeText(b.size_bytes) : "";
+    card.querySelector(".meta").textContent = b.version + " (" + b.build + ")" + mb + " · " + b.date;
+    card.querySelector("a.btn").href = "itms-services://?action=download-manifest&url=" + encodeURIComponent("https://dragoncherry.github.io/app-builds/apps/" + app + "/manifest.plist?b=" + b.build);
+  }).catch(function () {});
+});
+</script>
+</body>
+</html>
