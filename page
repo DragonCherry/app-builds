@@ -1,0 +1,11 @@
+#!/bin/zsh -f
+set -euo pipefail
+export PATH=/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin
+export GIT_TERMINAL_PROMPT=0
+export KIT="$HOME/Documents/Projects/MobileReleaseKit"
+source "$KIT/scripts/lib/publish-lock.sh"
+ADHOC_LOCK_WAIT_SEC=60
+ADHOC_LOCK_POLL_SEC=2
+acquire_publish_lock page-editor >&2
+trap 'release_publish_lock >&2' EXIT
+/usr/bin/python3 -B "${0:A:h}/page.py"
